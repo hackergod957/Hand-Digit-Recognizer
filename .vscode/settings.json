@@ -1,0 +1,12 @@
+{
+  "cSpell.words": [
+    "filelock",
+    "fsspec",
+    "mpmath",
+    "networkx",
+    "numpy",
+    "setuptools",
+    "sympy",
+    "torchvision"
+  ]
+}
